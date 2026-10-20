@@ -4,8 +4,11 @@ These are just notes if ur reading this. if ur V reading this then why are are u
 
 ### Classes 
 Enemy: goblin, dragon
+
 Player: wizard, barabarian, archer
+
 menu
+
 game state?
 
 thats 9
