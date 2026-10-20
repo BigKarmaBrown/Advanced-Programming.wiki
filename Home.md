@@ -12,3 +12,6 @@ menu
 game state?
 
 thats 9
+
+
+## if ur wondering why barbs, wizard and archers. i play a lot of clash royale
